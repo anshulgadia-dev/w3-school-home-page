@@ -1,0 +1,475 @@
+<!doctype html>
+<html>
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body>
+    <main class="w-full overflow-x-hidden">
+        <nav class="px-4 flex flex-row items-center justify-between w-full h-[50px] fixed bg-white">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/W3Schools_logo.svg/960px-W3Schools_logo.svg.png?20210601004220"
+                class="w-10" />
+            <ul class="hidden md:flex flex-row justify-evenly gap-2 h-full w-full items-center">
+                <li class="hover:bg-green-600 hover:text-white h-full flex flex-col justify-center px-2">Tutorials</li>
+                <li class="hover:bg-green-600 hover:text-white h-full flex flex-col justify-center px-2">References</li>
+                <li class="hover:bg-green-600 hover:text-white h-full flex flex-col justify-center px-2">Exercises</li>
+                <li class="hover:bg-green-600 hover:text-white h-full flex flex-col justify-center px-2">Certificates
+                </li>
+                <li><input type="text" placeholder="Search" class="border rounded-2xl border-black/20 p-1 px-2" /></li>
+                <li class="hover:bg-green-600 hover:text-white h-full flex flex-col justify-center px-2">Spaces</li>
+                <li class="hover:bg-green-600 hover:text-white h-full flex flex-col justify-center px-2">Teachers</li>
+                <li class="hover:bg-green-600 hover:text-white h-full flex flex-col justify-center px-2">Upgrade</li>
+                <li class="hover:bg-green-600 hover:text-white h-full flex flex-col justify-center px-2">Get Certified
+                </li>
+                <li class="bg-green-900 text-white py-2 px-6 rounded-xl">Sign In</li>
+            </ul>
+            <div class="block md:hidden">Menu</div>
+            <img src="https://img.icons8.com/?size=100&id=132&format=png&color=1A1A1A" class="w-8 block md:hidden" />
+            <button
+                class="bg-[#04AA6D] text-white py-2 px-6 rounded-xl block md:hidden justify-end block md:hidden">Sign
+                In</button>
+        </nav>
+        <main class="w-full bg-[#282A35] h-full">
+            <div class="bg-[#282A35] mt-[50px] w-full overflow-x-scroll md:overflow-x-hidden">
+                <ul class="flex flex-row justify-evenly uppercase text-sm text-white p-2 md:p-2 space-x-10 w-full">
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>Javascript</li>
+                    <li>SQL</li>
+                    <li>Python</li>
+                    <li>Java</li>
+                    <li>PHP</li>
+                    <li>How to</li>
+                    <li>w3.css</li>
+                    <li>c</li>
+                    <li>c++</li>
+                    <li>C#</li>
+                    <li>Bootstrap</li>
+                    <li>React</li>
+                    <li>Mysql</li>
+                    <li>Jquery</li>
+                    <li>Excel</li>
+                </ul>
+            </div>
+            <div class="text-white my-[100px] flex flex-col gap-5 justify-center items-center">
+                <h1 class="text-[40px] md:text-[50px] text-center font-bold">Learn to Code</h1>
+                <p class="text-[#FFF4A3] text-center text-[18px] font-semibold">With the world's largest web developer
+                    site.</p>
+                <span class="flex flex-row h-[40px] min-w-1/3 justify-center rounded-4xl overflow-hidden">
+                    <input type="text" class="bg-white px-4 py-3 text-[#282A35] w-full"
+                        placeholder="Search our tutorials, e.g.HTML" />
+                    <img class="h-full px-6 py-2 bg-[#04AA6D]"
+                        src="https://img.icons8.com/?size=100&id=132&format=png&color=FFFFFF" />
+                </span>
+                <p class="font-bold underline text-md md:text-xl text-center">Not Sure Where To Begin?</p>
+            </div>
+            <svg style="background-color:#D9EEE1;" width="100%" height="72" viewBox="0 0 100 100"
+                preserveAspectRatio="none">
+                <path id="wavepath" d="M0,0  L100, 0C35,150 35,0 0,100z" fill="#282A35"></path>
+            </svg>
+
+            <div class="w-full bg-[#D9EEE1] flex flex-row h-[80vh]">
+                <!-- left part -->
+                <div class="flex flex-col w-full md:w-1/2 justify-center gap-4 items-center">
+                    <h2 class="text-[60px] font-semibold md:text-[100px] text-black">HTML</h2>
+                    <p>The language for building web pages</p>
+                    <button class="bg-[#04AA6D] text-white rounded-3xl w-1/2 md:w-1/4 py-2">Learn HTML</button>
+                    <button class="bg-[#FFF4A3] text-black rounded-3xl w-1/2 md:w-1/4 py-2">Video Tutorial</button>
+                    <button class="bg-[#282A35] text-white rounded-3xl w-1/2 md:w-1/4 py-2">HTML Reference</button>
+                    <button class="bg-[#FFC0C7] text-black rounded-3xl w-1/2 md:w-1/4 py-2">Get Certified</button>
+                </div>
+
+
+                <!-- right part -->
+                <div class="w-1/2 hidden md:block">
+                    <div class="shadow-xl shadow-black p-4 w-fit bg-[#D9EEE1] rounded-xl">
+                        <p class="text-xl mt-4 mb-2">HTML Example:</p>
+                        <img src="./assets/card-img.png" />
+                        <button class="bg-[#04AA6D] text-white rounded-3xl px-8 py-2 my-2">Try it Yourself</button>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="w-full bg-[#FFF4A3] flex flex-row h-[80vh] justify-center items-center">
+                <!-- left part -->
+                <div class="flex flex-col w-full md:w-1/2 justify-between gap-4 items-center">
+                    <h2 class="text-[60px] font-semibold md:text-[100px] text-black">CSS</h2>
+                    <p>The language for styling web pages</p>
+                    <button class="bg-[#04AA6D] text-white rounded-3xl w-1/2 md:w-1/4 py-2">Learn HTML</button>
+                    <button class="bg-[#282A35] text-white rounded-3xl w-1/2 md:w-1/4 py-2">CSS Reference</button>
+                    <button class="bg-[#FFC0C7] text-black rounded-3xl w-1/2 md:w-1/4 py-2">Get Certified</button>
+                </div>
+
+
+                <!-- right part -->
+                <div class="w-1/2 hidden md:block">
+                    <div class="shadow-xl shadow-black p-4 w-fit bg-[#D9EEE1] rounded-xl">
+                        <p class="text-xl mt-4 mb-2">CSS Example:</p>
+                        <img src="./assets/card-img.png" />
+                        <button class="bg-[#04AA6D] text-white rounded-3xl px-8 py-2 my-2">Try it Yourself</button>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="w-full bg-[#282A35] flex flex-row h-[80vh] justify-center items-center">
+                <!-- left part -->
+                <div class="flex flex-col w-full md:w-1/2 justify-between gap-4 items-center">
+                    <h2 class="text-[60px] font-semibold md:text-[100px] text-white">Javascript</h2>
+                    <p class="text-white">The language for programming web pages</p>
+                    <button class="bg-[#04AA6D] text-white rounded-3xl w-1/2 md:w-1/4 py-2">Learn Javascript</button>
+                    <button class="bg-white text-black rounded-3xl w-1/2 md:w-1/4 text-sm py-2">Javascript
+                        Reference</button>
+                    <button class="bg-[#FFC0C7] text-black rounded-3xl w-1/2 md:w-1/4 py-2">Get Certified</button>
+                </div>
+
+
+                <!-- right part -->
+                <div class="w-1/2 hidden md:block">
+                    <div class="shadow-xl shadow-black p-4 w-fit bg-[#D9EEE1] rounded-xl">
+                        <p class="text-xl mt-4 mb-2">Javascript Example:</p>
+                        <img src="./assets/card-img.png" />
+                        <button class="bg-[#04AA6D] text-white rounded-3xl px-8 py-2 my-2">Try it Yourself</button>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="w-full bg-[#96D4D4] flex flex-row h-[80vh] justify-center items-center">
+                <!-- left part -->
+                <div class="flex flex-col w-1/2 justify-between gap-4 items-center">
+                    <h2 class="text-[60px] font-semibold md:text-[100px] text-center text-black">SQL</h2>
+                    <p class="text-black text-center">A language for accessing databases</p>
+                    <button class="bg-[#04AA6D] text-white rounded-3xl w-full md:w-1/4 py-2">Learn SQL</button>
+                    <button class="bg-white text-black rounded-3xl w-full md:w-1/4 text-sm py-2">SQL Reference</button>
+                    <button class="bg-[#FFC0C7] text-black rounded-3xl w-full md:w-1/4 py-2">Get Certified</button>
+                </div>
+
+
+                <!-- right part -->
+                <div class="w-1/2 hidden md:block">
+                    <div class="shadow-xl shadow-black p-4 w-fit bg-[#D9EEE1] rounded-xl">
+                        <p class="text-xl mt-4 mb-2">SQL Example:</p>
+                        <img src="./assets/card-img.png" />
+                        <button class="bg-[#04AA6D] text-white rounded-3xl px-8 py-2 my-2">Try it Yourself</button>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="bg-[#282A35] p-2 md:p-10">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-2 md:gap-14">
+                    <!-- card 1 -->
+                    <div class="flex flex-col items-center justify-between gap-8 bg-[#FFC0C7] px-10 py-10 rounded-md ">
+                        <h2 class="text-4xl font-semibold">PHP</h2>
+                        <h2>A Web server programming language</h2>
+                        <button class="bg-[#282A35] text-white rounded-3xl px-12 py-2">Learn PHP</button>
+                    </div>
+
+                    <div class="flex flex-col items-center justify-between gap-8 bg-[#FFF4A3] px-10 py-10 rounded-md ">
+                        <h2 class="text-4xl font-semibold">jQuery</h2>
+                        <h2>A JS library for developing web pages</h2>
+                        <button class="bg-[#282A35] text-white rounded-3xl px-12 py-2">Learn jQuery</button>
+                    </div>
+
+                    <div class="flex flex-col items-center justify-between gap-8 bg-[#F3ECEA] px-10 py-10 rounded-md ">
+                        <h2 class="text-4xl font-semibold">Java</h2>
+                        <h2>A programming language</h2>
+                        <button class="bg-[#282A35] text-white rounded-3xl px-12 py-2">Learn Java</button>
+                    </div>
+
+                    <div class="flex flex-col items-center justify-between gap-8 bg-[#E9EEE1] px-10 py-10 rounded-md ">
+                        <h2 class="text-4xl font-semibold">C++</h2>
+                        <h2>A programming language</h2>
+                        <button class="bg-[#282A35] text-white rounded-3xl px-12 py-2">Learn C++</button>
+                    </div>
+
+
+
+
+                    <div class="flex flex-col items-center justify-between gap-8 bg-[#96D4D4] px-10 py-10 rounded-md ">
+                        <h2 class="text-4xl font-semibold">W3.CSS</h2>
+                        <h2>A CSS framework for faster and better responsive web pages</h2>
+                        <button class="bg-[#282A35] text-white rounded-3xl px-12 py-2">Learn W3.CS</button>
+                    </div>
+
+                    <div class="flex flex-col items-center justify-between gap-8 bg-[#E7E9EB] px-10 py-10 rounded-md ">
+                        <h2 class="text-4xl font-semibold">Bootstrap</h2>
+                        <h2>A CSS framework for designing better web pages</h2>
+                        <button class="bg-[#282A35] text-white rounded-3xl px-12 py-2">Learn Bootstrap</button>
+                    </div>
+
+
+                    <div class="flex flex-col items-center justify-between gap-8 bg-[#FFC0C7] px-10 py-10 rounded-md ">
+                        <h2 class="text-4xl font-semibold">C</h2>
+
+                    </div>
+
+
+                    <div class="flex flex-col items-center justify-between gap-8 bg-[#FFF4A3] px-10 py-10 rounded-md ">
+                        <h2 class="text-4xl font-semibold">C#</h2>
+                    </div>
+
+                    <div class="flex flex-row items-center justify-between gap-8">
+                        <h2 class="text-3xl bg-[#F3ECEA] w-full h-full py-10 px-10 rounded-md text-center">R</h2>
+                        <h2 class="text-3xl bg-[#D9EEE1] w-full h-full py-10 px-10 rounded-md text-center">Kotlin</h2>
+                    </div>
+
+                    <div class="flex flex-row items-center justify-between gap-8">
+                        <h2 class="text-3xl bg-[#96D4D4] w-full h-full py-10 px-10 rounded-md text-center">Node.js</h2>
+                        <h2 class="text-3xl bg-[#FFC0C7] w-full h-full py-10 px-10 rounded-md text-center">React</h2>
+                    </div>
+
+                    <div class="flex flex-row items-center justify-between gap-8">
+                        <h2 class="text-3xl bg-[#FFF4A3] w-full h-full py-10 px-10 rounded-md text-center">JSON</h2>
+                        <h2 class="text-3xl bg-[#F3ECEA] w-full h-full py-10 px-10 rounded-md text-center">Vue</h2>
+                    </div>
+
+                    <div class="flex flex-row items-center justify-between gap-8">
+                        <h2 class="text-3xl bg-[#D9EEE1] w-full h-full py-10 px-10 rounded-md text-center">MySQL</h2>
+                        <h2 class="text-3xl bg-[#96D4D4] w-full h-full py-10 px-10 rounded-md text-center">XML</h2>
+                    </div>
+
+                    <div class="flex flex-row items-center justify-between gap-8">
+                        <h2 class="text-3xl bg-[#FFC0C7] w-full h-full py-10 px-10 rounded-md text-center">Saas</h2>
+                        <h2 class="text-3xl bg-[#FFF4A3] w-full h-full py-10 px-10 rounded-md text-center">Icons</h2>
+                    </div>
+
+                    <div class="flex flex-row items-center justify-between gap-8">
+                        <h2 class="text-3xl bg-[#F3ECEA] w-full h-full py-10 px-10 rounded-md text-center">RWD</h2>
+                        <h2 class="text-3xl bg-[#D9EEE1] w-full h-full py-10 px-10 rounded-md text-center">Graphics</h2>
+                    </div>
+
+                    <div class="flex flex-row items-center justify-between gap-8">
+                        <h2 class="text-3xl bg-[#96D4D4] w-full h-full py-10 px-10 rounded-md text-center">SVG</h2>
+                        <h2 class="text-3xl bg-[#FFC0C7] w-full h-full py-10 px-10 rounded-md text-center">Canvas</h2>
+                    </div>
+
+
+                    <div class="flex flex-row items-center justify-between gap-8">
+                        <h2 class="text-3xl bg-[#FFF4A3] w-full h-full py-10 px-10 rounded-md text-center">Resberry Pi
+                        </h2>
+                        <h2 class="text-3xl bg-[#F3ECEA] w-full h-full py-10 px-10 rounded-md text-center">Cyber
+                            Security</h2>
+                    </div>
+
+
+                    <div class="flex flex-row items-center justify-between gap-8">
+                        <h2 class="text-3xl bg-[#D9EEE1] w-full h-full py-10 px-10 rounded-md text-center">Colors</h2>
+                        <h2 class="text-3xl bg-[#96D4D4] w-full h-full py-10 px-10 rounded-md text-center">Git</h2>
+                    </div>
+
+                    <div class="flex flex-row items-center justify-between gap-8">
+                        <h2 class="text-3xl bg-[#FFC0C7] w-full h-full py-10 px-10 rounded-md text-center">Matplotlib
+                        </h2>
+                        <h2 class="text-3xl bg-[#FFF4A3] w-full h-full py-10 px-10 rounded-md text-center">Numpy</h2>
+                    </div>
+
+                    <div class="flex flex-row items-center justify-between gap-8">
+                        <h2 class="text-3xl bg-[#F3ECEA] w-full h-full py-10 px-10 rounded-md text-center">Pandas</h2>
+                        <h2 class="text-3xl bg-[#D9EEE1] w-full h-full py-10 px-10 rounded-md text-center">SciPy</h2>
+                    </div>
+
+
+                    <div class="flex flex-row items-center justify-between gap-8">
+                        <h2 class="text-3xl bg-[#96D4D4] w-full h-full py-10 px-10 rounded-md text-center">ASP</h2>
+                        <h2 class="text-3xl bg-[#FFC0C7] w-full h-full py-10 px-10 rounded-md text-center">AngularJS
+                        </h2>
+                    </div>
+
+                    <div class="flex flex-row items-center justify-between gap-8">
+                        <h2 class="text-3xl bg-[#FFF4A3] w-full h-full py-10 px-10 rounded-md text-center">AppML</h2>
+                        <h2 class="text-3xl bg-[#F3ECEA] w-full h-full py-10 px-10 rounded-md text-center">Go</h2>
+                    </div>
+
+                    <div class="flex flex-row items-center justify-between gap-8">
+                        <h2 class="text-3xl bg-[#D9EEE1] w-full h-full py-10 px-10 rounded-md text-center">TypeScript
+                        </h2>
+                        <h2 class="text-3xl bg-[#96D4D4] w-full h-full py-10 px-10 rounded-md text-center">Django</h2>
+                    </div>
+
+                    <div class="flex flex-row items-center justify-between gap-8">
+                        <h2 class="text-3xl bg-[#FFC0C7] w-full h-full py-10 px-10 rounded-md text-center">MongoDB</h2>
+                        <h2 class="text-3xl bg-[#FFF4A3] w-full h-full py-10 px-10 rounded-md text-center">Statistics
+                        </h2>
+                    </div>
+
+                    <div class="flex flex-row items-center justify-between gap-8">
+                        <h2 class="text-3xl bg-[#F3ECEA] w-full h-full py-10 px-10 rounded-md text-center">Data Science
+                        </h2>
+                        <h2 class="text-3xl bg-[#F3ECEA] w-full h-full py-10 px-10 rounded-md text-center">PostgreSQL
+                        </h2>
+                    </div>
+
+                    <div class="flex flex-row items-center justify-between gap-8">
+                        <h2 class="text-3xl bg-[#96D4D4] w-full h-full py-10 px-10 rounded-md text-center">HowTo</h2>
+                        <h2 class="text-3xl bg-[#FFC0C7] w-full h-full py-10 px-10 rounded-md text-center">Rust</h2>
+                    </div>
+
+                    <div class="flex flex-row items-center justify-between gap-8">
+                        <h2 class="text-3xl bg-[#FFF4A3] w-full h-full py-10 px-10 rounded-md text-center">Spaces</h2>
+                        <h2 class="text-3xl bg-[#D9EEE1] w-full h-full py-10 px-10 rounded-md text-center">Typing Speed
+                        </h2>
+                    </div>
+
+                    <div class="flex flex-col items-center justify-between gap-8 bg-[#96D4D4] px-10 py-10 rounded-md ">
+                        <h2 class="text-3xl text-center">Excel</h2>
+                    </div>
+
+
+                    <div class="flex flex-col items-center justify-between gap-8 bg-[#FFF4A3] px-10 py-10 rounded-md ">
+                        <h2 class="text-3xl">DSA</h2>
+                    </div>
+
+
+                    <div class="flex flex-col items-center justify-between gap-8 bg-[#FFC0C7] px-10 py-10 rounded-md ">
+                        <h2 class="text-3xl">Machine Learning</h2>
+                    </div>
+
+
+                    <div class="flex flex-col items-center justify-between gap-8 bg-[#F3ECEA] px-10 py-10 rounded-md ">
+                        <h2 class="text-3xl text-center">Artificial Intelligence</h2>
+                    </div>
+
+                    <div class="flex flex-col items-center justify-between gap-8 bg-[#D9EEE1] px-10 py-10 rounded-md ">
+                        <h2 class="text-3xl text-center">Introduction to programming</h2>
+                    </div>
+
+
+                    <div class="flex flex-col items-center justify-between gap-8 bg-[#96D4D4] px-10 py-10 rounded-md ">
+                        <h2 class="text-3xl">Bash</h2>
+                    </div>
+
+                    <div class="flex flex-col items-center justify-between gap-8 bg-[#FFF4A3] px-10 py-10 rounded-md ">
+                        <h2 class="text-3xl">Swift</h2>
+                    </div>
+
+
+                    <div class="flex flex-col items-center justify-between gap-8 bg-[#FFC0C7] px-10 py-10 rounded-md ">
+                        <h2 class="text-3xl">Angular</h2>
+                    </div>
+
+                </div>
+            </div>
+            </div>
+
+
+
+            <!-- login and sign up section -->
+            <div class="w-full bg-[#D9EEE1] py-24 flex flex-col justify-center items-center gap-5">
+                <h2 class="text-3xl md:text-5xl font-semibold">Login in / Sign Up</h2>
+                <p class="w-full md:w-1/2 text-center text-md font-semibold">Create an account to track your progress,
+                    get your own website, and get access to more features and learning materials:</p>
+                <img src="https://www.w3schools.com/images/image_landing.svg" />
+                <button class="bg-[#04AA6D] text-white py-3 mt-8 px-36 rounded-full text-xl">Sign In</button>
+            </div>
+
+
+            <!-- code editor -->
+            <div class="w-full bg-[#282A35] py-24 px-4 flex flex-col justify-center items-center gap-5">
+                <h2 class="text-white text-3xl md:text-5xl font-semibold">Code Editor</h2>
+                <p class="text-white w-full md:w-2/3 text-center text-md font-semibold">With our online code editor, you
+                    can edit code and view the result in your browser</p>
+                <img class="p-5" src="https://www.w3schools.com/codeeditor.webp" />
+                <button
+                    class="bg-[#04AA6D] text-white py-3 w-full md:w-fit px-0 md:px-10 rounded-md text-md text-start pl-2">Try
+                    Frontend Editor (HTML/CSS/JS)</button>
+                <button
+                    class="bg-[#FFF4A3] text-black py-3 w-full md:w-fit px-0 md:px-10 rounded-md text-md text-start pl-2">Try
+                    Backend Editor (Python/PHP/Java/C..)</button>
+            </div>
+
+
+            <!-- w3 schools section -->
+            <div class="w-full bg-white py-24 flex flex-col justify-center items-center gap-5">
+                <h2 class="text-3xl md:text-5xl font-semibold">W3Schools Spaces</h2>
+                <p class="w-full md:w-1/2 text-center text-md font-semibold">If you want to create your own website,
+                    check out <span class="text-[#04AA6D] underline">W3Schools Spaces</span>.</p>
+                <p class="text-black w-full md:w-2/3 text-center text-sm font-semibold">No installation required - just
+                    open your browser and start coding:</p>
+                <img src="https://www.w3schools.com/spaces/dynamicspaces.webp" />
+                <button class="bg-[#04AA6D] text-white py-3 mt-8 px-24 rounded-full text-xl">Learn More</button>
+            </div>
+
+
+            <!-- become plus user -->
+            <div class="h-screen bg-[#282A35] flex flex-col justify-center items-center gap-8 text-white">
+                <h2 class="text-5xl font-bold text-center">Become a Plus User</h2>
+                <p class="text-2xl">And unlock powerful features:</p>
+                <ul class="flex flex-col gap-4">
+                    <li class="flex flex-row gap-2">
+                        <img src="https://www.w3schools.com/spaces/files/check3.db67d31e.svg" />
+                        Browse W3Schools without ads
+                    </li>
+                    <li class="flex flex-row gap-2">
+                        <img src="https://www.w3schools.com/spaces/files/check3.db67d31e.svg" />
+                        Build and host Websites
+                    </li>
+                    <li class="flex flex-row gap-2">
+                        <img src="https://www.w3schools.com/spaces/files/check3.db67d31e.svg" />
+                        Unlimited challenges
+                    </li>
+                    <li class="flex flex-row gap-2">
+                        <img src="https://www.w3schools.com/spaces/files/check3.db67d31e.svg" />
+                        Unlimited practice tests
+                    </li>
+                    <li class="flex flex-row gap-2">
+                        <img src="https://www.w3schools.com/spaces/files/check3.db67d31e.svg" />
+                        Get extra credits
+                    </li>
+                    <li class="flex flex-row gap-2">
+                        <img src="https://www.w3schools.com/spaces/files/check3.db67d31e.svg" />
+                        Priority support
+                    </li>
+                </ul>
+                <button class="bg-[#04AA6D] text-white py-3 mt-8 px-24 rounded-full text-xl">Learn More</button>
+            </div>
+
+            <!-- break line -->
+            <div class="h-[5px] bg-green-100"></div>
+
+            <div class="h-screen bg-[#282A35] w-full flex flex-col md:flex-row">
+
+                <div
+                    class="w-full md:w-1/2 h-full bg-[#282A35] flex flex-col justify-center items-center gap-8 text-white">
+                    <h2 class="text-5xl font-bold text-center">For Teachers</h2>
+                    <p class="text-2xl">Streamline your teaching:</p>
+                    <ul class="flex flex-col gap-4">
+                        <li class="flex flex-row gap-2">
+                            <img src="https://www.w3schools.com/spaces/files/check3.db67d31e.svg" />
+                            Manage your classroom
+                        </li>
+                        <li class="flex flex-row gap-2">
+                            <img src="https://www.w3schools.com/spaces/files/check3.db67d31e.svg" />
+                            Ready-to-use learning materials
+                        </li>
+                        <li class="flex flex-row gap-2">
+                            <img src="https://www.w3schools.com/spaces/files/check3.db67d31e.svg" />
+                            Customize study plans
+                        </li>
+                        <li class="flex flex-row gap-2">
+                            <img src="https://www.w3schools.com/spaces/files/check3.db67d31e.svg" />
+                            Track student progress
+                        </li>
+                        <li class="flex flex-row gap-2">
+                            <img src="https://www.w3schools.com/spaces/files/check3.db67d31e.svg" />
+                            Interactive coding challenges
+                        </li>
+                    </ul>
+                    <button class="bg-[#04AA6D] text-white py-3 mt-8 px-24 rounded-full text-xl">Learn More</button>
+                </div>
+
+                <div class="md:w-1/2 flex justify-center items-center">
+                    <img class="w-full md:w-3/4" src="https://www.w3schools.com/images/classroom.webp" />
+                </div>
+            </div>
+
+        </main>
+    </main>
+</body>
+
+</html>
